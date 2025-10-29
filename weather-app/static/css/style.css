@@ -1,0 +1,40 @@
+body {
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #00b894, #00a085);
+    color: white;
+    border-radius: 15px 15px 0 0 !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #6c5ce7, #5f3dc4);
+    border: none;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5f3dc4, #6c5ce7);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+.form-control {
+    border-radius: 25px;
+    border: 2px solid #e9ecef;
+    padding: 12px 20px;
+}
+
+.form-control:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 0 0.2rem rgba(108, 92, 231, 0.25);
+}
